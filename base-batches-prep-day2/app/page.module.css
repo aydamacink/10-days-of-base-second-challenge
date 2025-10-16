@@ -1,39 +1,114 @@
 .container {
-  display: grid;
-  grid-template-rows: auto 1fr;
-  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 24px;
+  background: var(--background);
+  color: var(--foreground);
 }
 
 .headerWrapper {
   display: flex;
   justify-content: flex-end;
-  padding: 1rem;
+  margin-bottom: 16px;
 }
 
 .content {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding-bottom: 5vh;
+  max-width: 720px;
+  margin: 0 auto;
 }
 
 .title {
-  font-size: clamp(2rem, 8vw, 80px);
-  font-weight: 500;
-  letter-spacing: -0.02em;
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 700;
+  text-align: center;
+  margin: 16px 0 24px;
 }
 
-.componentsTitle {
+.card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.label {
   font-weight: 600;
-  margin-top: 2rem;
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 6px;
 }
 
-.components {
-  list-style-type: disc;
-  margin-top: 0.75rem;
+.address {
+  font-size: 14px;
+  word-break: break-all;
+  color: #444;
 }
 
-.components a:hover {
-  text-decoration: underline;
+.balanceSection {
+  margin-top: 14px;
+}
+
+.balance {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a73e8;
+  margin-top: 6px;
+}
+
+.input {
+  width: 100%;
+  height: 40px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  padding: 0 12px;
+  margin: 10px 0 12px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.12);
+}
+
+.button {
+  display: inline-block;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #1a73e8;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.errorMessage {
+  background: #fff8e1;
+  border: 1px solid #ffe59a;
+  color: #5f4b00;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.networkInfo {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.signatureText {
+  margin-top: 10px;
+}
+
+.signatureHash {
+  margin-top: 6px;
+  font-size: 12px;
+  word-break: break-all;
+  opacity: 0.9;
 }
